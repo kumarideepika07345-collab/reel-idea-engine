@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reel-idea-engine"
+version = "0.1.0"
+description = "Rule-based reel ideas from trend mechanics: 5 ideas from a trend list, pick the best (no LLM, no key)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "Naman Kumar Chotia", email = "namankumarchotia@gmail.com"}]
+keywords = ["reel ideas", "content ideas", "hook generator",
+            "short-form content", "instagram reels", "tiktok ideas",
+            "video ideas", "content brainstorming", "trend mechanic",
+            "viral hooks", "reel hooks", "creator tools",
+            "video scripting", "social media content", "idea generator"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/namankumarchotia-jpg/reel-idea-engine"
+Repository = "https://github.com/namankumarchotia-jpg/reel-idea-engine"
+Issues = "https://github.com/namankumarchotia-jpg/reel-idea-engine/issues"
+
+[project.scripts]
+reel-idea-engine = "reel_idea_engine.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
